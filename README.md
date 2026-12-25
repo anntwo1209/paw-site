@@ -18,6 +18,7 @@ Import this repository. `vercel.json` already points Vercel at `public/`, so lea
 |---|---|
 | Wording | `public/index.html` |
 | Colours, type sizes, spacing | `public/css/style.css` (brand values are at the top) |
+| Link preview image | `public/images/share.jpg` (1200 x 630) |
 | Photos | `public/images/hero.webp` and `public/images/conversation.webp` |
 
 ## Brand rules used here
