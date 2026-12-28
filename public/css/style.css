@@ -93,6 +93,22 @@ h1 span { display: block; }
 .services h3 { font-size: 24px; line-height: 1.3; font-weight: 600; }
 .services p { margin-top: 12px; font-size: 18px; line-height: 1.6; color: var(--muted); text-wrap: pretty; }
 
+/* Resources page */
+.nav a[aria-current="page"] { font-weight: 600; }
+.page-title { padding-top: 72px; }
+.page-title h1 { max-width: 760px; }
+.page-title p { max-width: 560px; margin-top: 24px; font-size: 22px; color: var(--muted); text-wrap: pretty; }
+.resource { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 64px; align-items: center; padding-top: 88px; }
+.resource img { height: auto; border: 1px solid var(--rule); border-radius: 28px; }
+.resource h2 { margin-top: 8px; font-size: 44px; line-height: 1.1; font-weight: 600; letter-spacing: -0.012em; }
+.resource .summary { margin-top: 16px; font-size: 20px; text-wrap: pretty; }
+.resource dl { margin: 24px 0 28px; border-bottom: 1px solid var(--rule); }
+.resource dl div { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid var(--rule); font-size: 17px; }
+.resource dt { color: var(--muted); }
+.resource dd { margin: 0; }
+.resource .button { margin-top: 0; }
+.steps { padding: 0; list-style: none; }
+
 /* Contact and footer */
 .contact { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: var(--gap); align-items: end; padding-top: 152px; padding-bottom: 120px; }
 .contact p { font-size: 19px; color: var(--muted); }
@@ -102,7 +118,10 @@ h1 span { display: block; }
 @media (max-width: 960px) {
   :root { --gutter: 24px; --gap: 48px; }
   .section { padding-top: 88px; }
-  .hero, .split, .contact { grid-template-columns: minmax(0, 1fr); }
+  .hero, .split, .contact, .resource { grid-template-columns: minmax(0, 1fr); }
+  .page-title { padding-top: 40px; }
+  .resource { gap: 40px; padding-top: 56px; }
+  .resource img { border-radius: 16px; }
   .hero { padding-top: 32px; }
   .hero-photo { height: 420px; }
   .connector { width: 62%; }
@@ -115,6 +134,9 @@ h1 span { display: block; }
 }
 
 @media (max-width: 480px) {
+  .nav { flex-wrap: wrap; gap: 0 18px; }
+  .nav a { font-size: 16px; }
+  .resource h2 { font-size: 36px; }
   h1 { font-size: clamp(30px, 9.7vw, 38px); }
   .mail { font-size: clamp(16px, 5.3vw, 24px); }
 }
